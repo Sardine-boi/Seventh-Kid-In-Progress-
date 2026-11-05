@@ -3,13 +3,11 @@ Im trying to make this horror game as an absolute beginner, currently using a tu
 
 SO far:
 -- Have completed basic movement for playerscript
--- created testing room
--- added basic collisions
+-- created the First and Second floors for the house
 
 
 What Need to achieve in next few weeks:
 
--- create better house model
 -- create graphics and textures for house glb.
 -- fix lighting (current lighting is disgusting)
 -- hopefully start creating the monster
